@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MS Reply — Smart Auto-Reply for Android</title>
+  <meta name="description" content="MS Reply helps creators and businesses automate replies across WhatsApp, Instagram, Messenger, and Facebook Pages with on-device privacy." />
+  <link rel="icon" type="image/png" href="assets/msreply-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand" aria-label="MS Reply Home">
+        <img src="assets/msreply-icon.png" alt="MS Reply App Icon" />
+        <span>MS Reply</span>
+      </a>
+      <button class="menu-btn" type="button" aria-label="Toggle Menu" onclick="document.getElementById('nav').classList.toggle('open')">Menu</button>
+      <nav id="nav" class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="#permissions">Permissions</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <img src="assets/msreply-icon.png" alt="MS Reply Logo" class="hero-icon" />
+        <div>
+          <span class="badge">Android Auto-Reply Assistant</span>
+          <h1>Automated Replies &amp; Comment Workflows Built for Privacy</h1>
+          <p>
+            MS Reply lets you answer incoming chat notifications and manage Instagram and Facebook Page
+            comment replies directly from your Android phone—with full user control, local encrypted storage,
+            and zero third-party ad tracking.
+          </p>
+          <div class="actions">
+            <a href="privacy-policy.html" class="btn btn-primary">Read Privacy Policy</a>
+            <a href="data-deletion.html" class="btn btn-outline">Data Deletion Guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <h2 class="section-title">Key Features</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Notification Auto-Reply</h3>
+          <p>Respond automatically to incoming message notifications directly on your device without needing external servers.</p>
+          <div class="pill-list">
+            <span class="pill">WhatsApp</span>
+            <span class="pill">WhatsApp Business</span>
+            <span class="pill">Instagram DM</span>
+            <span class="pill">Messenger</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Reels, Posts &amp; Comment Automation</h3>
+          <p>Connect your Facebook Pages and linked Professional Instagram accounts to automate comment replies and private DMs.</p>
+          <ul>
+            <li>Keyword, exact match, prefix, regex, or all-comment matching</li>
+            <li>Reusable templates and interactive link-button DM flows</li>
+            <li>Per-reel automation toggle and hidden reel management</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Missed-Reply Catch-Up &amp; Broadcasts</h3>
+          <p>Review selected reels or posts by date range, check missed comments, or send custom updates with background progress tracking.</p>
+          <ul>
+            <li>Filter content by preset days or manual calendar date</li>
+            <li>Run tasks in the background with live Home progress status</li>
+            <li>Jump directly from Activity logs to the original comment</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Custom Rules, Cooldowns &amp; Lock</h3>
+          <p>Fine-tune how replies behave and keep your connected accounts protected behind your phone's lock screen.</p>
+          <ul>
+            <li>Custom reply delay and per-person cooldown timers</li>
+            <li>Separate toggles for notification replies and account API replies</li>
+            <li>Optional fingerprint, face, or device PIN lock for connected accounts</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Automatic Backup &amp; QR Phone Transfer</h3>
+          <p>Keep your rules, templates, logs, and settings safe locally and move smoothly to a new Android phone.</p>
+          <ul>
+            <li>Real-time local dual-folder backup (optional permission)</li>
+            <li>Auto or manual file restore anytime</li>
+            <li>Transfer everything directly between phones via QR code over Wi-Fi</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>No Ads &amp; On-Device Control</h3>
+          <p>MS Reply runs directly on your phone. Everything can be paused, cleared, or disconnected anytime inside Settings.</p>
+          <ul>
+            <li>Zero advertising SDKs or ad tracking</li>
+            <li>No sale or sharing of personal messages or account data</li>
+            <li>Clear activity log and account disconnect in one tap</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="permissions" class="section">
+      <h2 class="section-title">Permissions &amp; Transparency</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Notification Access</h3>
+          <p>Required only if you enable Notification Auto-Reply. Reads supported chat notifications locally on your phone so MS Reply can send your reply via Android's built-in notification reply action.</p>
+        </article>
+        <article class="card">
+          <h3>Social Account Sign-In</h3>
+          <p>Optional official Facebook Login connects only the Facebook Pages and Instagram Professional accounts you explicitly select, using encrypted token storage on your device.</p>
+        </article>
+        <article class="card">
+          <h3>Storage, Camera &amp; Background</h3>
+          <p>Storage access is optional for persistent local backups; Camera is used only when scanning a nearby-transfer QR code; background service permission keeps enabled rules running reliably.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="brand" aria-label="Return to MS Reply Home">
+        <img src="assets/msreply-icon.png" alt="MS Reply Icon" />
+        <span>MS Reply</span>
+      </a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </div>
+      <div class="footer-note">
+        &copy; 2026 MS Reply. Clicking the MS Reply icon or name on any page returns to the MS Reply Home page. Contact: <a href="mailto:support@msreply.example">support@msreply.example</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Deletion — MS Reply</title>
+  <meta name="description" content="How to delete your connected Meta accounts and local app data from MS Reply." />
+  <link rel="icon" type="image/png" href="assets/msreply-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand" aria-label="Return to MS Reply Home">
+        <img src="assets/msreply-icon.png" alt="MS Reply App Icon" />
+        <span>MS Reply</span>
+      </a>
+      <button class="menu-btn" type="button" aria-label="Toggle Menu" onclick="document.getElementById('nav').classList.toggle('open')">Menu</button>
+      <nav id="nav" class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#features">Features</a>
+        <a href="index.html#permissions">Permissions</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="data-deletion.html" class="active">Data Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc-wrap">
+    <article class="doc-card">
+      <div class="doc-header">
+        <img src="assets/msreply-icon.png" alt="MS Reply App Icon" />
+        <div>
+          <h1>User Data Deletion Instructions</h1>
+          <div class="doc-meta">MS Reply &middot; Google Play &amp; Meta Platform Compliance</div>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        MS Reply does not store your messages, comments, or social credentials on external developer servers. All data resides on your Android phone and can be deleted completely by following the steps below.
+      </div>
+
+      <h2>Option 1: Delete Data Inside MS Reply</h2>
+      <ul>
+        <li><strong>Disconnect Facebook &amp; Instagram Accounts:</strong> Open <em>MS Reply &rarr; Settings &rarr; Accounts &rarr; Log out</em>. This disables API automation and permanently erases encrypted Page/Instagram tokens from the app.</li>
+        <li><strong>Clear Activity Logs:</strong> Open <em>MS Reply &rarr; Settings &rarr; Clear activity</em> to delete all logged message and comment events.</li>
+        <li><strong>Turn Off Notification Listener:</strong> Open Android <em>Settings &rarr; Notification access</em> and switch off <strong>MS Reply</strong>.</li>
+      </ul>
+
+      <h2>Option 2: Remove MS Reply Access via Facebook Settings</h2>
+      <p>You can also revoke MS Reply's permissions directly from your Facebook account at any time:</p>
+      <ul>
+        <li>Open Facebook and go to <strong>Settings &amp; Privacy &rarr; Settings</strong>.</li>
+        <li>Select <strong>Security and Login &rarr; Business Integrations</strong> (or <strong>Apps and Websites</strong>).</li>
+        <li>Locate <strong>MS Reply</strong> and choose <strong>Remove</strong> to revoke all granted Page and Instagram permissions.</li>
+      </ul>
+
+      <h2>Option 3: Uninstall &amp; Remove Local Backup Files</h2>
+      <ul>
+        <li>Uninstall <strong>MS Reply</strong> from your Android device to wipe all internal app data, rules, templates, and encrypted storage.</li>
+        <li>If you enabled optional external backups, delete the <code>MSReply</code> folders inside your device's <code>Documents</code> and <code>Android/media</code> directories using your phone's file manager.</li>
+      </ul>
+
+      <h2>Need Assistance?</h2>
+      <p>If you require help confirming data removal or have questions, email us at <a href="mailto:support@msreply.example">support@msreply.example</a>.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="index.html" class="brand" aria-label="Return to MS Reply Home">
+        <img src="assets/msreply-icon.png" alt="MS Reply Icon" />
+        <span>MS Reply</span>
+      </a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </div>
+      <div class="footer-note">&copy; 2026 MS Reply. Tap the MS Reply logo or title to return to Home.</div>
+    </div>
+  </footer>
+</body>
+</html>
